@@ -1,0 +1,26 @@
+export const business = {
+  name: "Attila Fulop's Painting",
+  tagline: "Craftsmanship You Can See.",
+  subtagline: "Woodstock's trusted residential and commercial painters. Exceptional finishes, honest pricing — every job.",
+  phone: "+15192217432",
+  phoneDisplay: "📞 519-221-7432",
+  city: "Woodstock, ON",
+  address: "Serving Woodstock & South-West Oxford Area",
+  instagram: "",
+  facebook: "",
+  hours: "Mon–Fri: 7am – 6pm · Sat: 8am – 4pm",
+  rating: "5.0",
+  reviewCount: "10+",
+  services: [
+    { id: "interior-painting", name: "Interior Painting", description: "Flawless interior finishes for living rooms, bedrooms, kitchens and more. We prep every surface, protect your furniture and leave zero mess.", image: "https://images.unsplash.com/photo-1562259929-b4e1fd3aef09?w=800&q=80", price: "Free Quote" },
+    { id: "exterior-painting", name: "Exterior Painting", description: "Durable, weather-resistant exterior coatings that protect your home and boost curb appeal. We handle prep, priming and the perfect finish coat.", image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&q=80", price: "Free Quote" },
+    { id: "new-construction", name: "New Construction Painting", description: "Complete painting packages for new builds. We coordinate with your builder for seamless, on-time delivery from drywall to final coat.", image: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&q=80", price: "Free Quote" },
+    { id: "staining-finishing", name: "Staining & Wood Finishing", description: "Decks, fences, doors and trim stained and sealed to perfection. Enhance the natural beauty of wood with long-lasting protection.", image: "https://images.unsplash.com/photo-1558618047-3c5d8f7e7f7e?w=800&q=80", price: "Free Quote" },
+    { id: "commercial", name: "Commercial Painting", description: "Offices, retail spaces, warehouses and multi-unit buildings. We work on your schedule to minimize disruption to your business.", image: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&q=80", price: "Free Quote" },
+  ],
+  reviews: [
+    { name: "Shawn L.", text: "Attila and his crew are the best painters around! This is the second time having him paint our entire new build, and he's amazing — very efficient, very detail oriented.", rating: 5 },
+    { name: "Carol B.", text: "First class work and first class people. They have painted multiple houses for us and we love their work. Honest, reliable and great to work with every day.", rating: 5 },
+    { name: "Mike H.", text: "Had Attila paint our entire home inside and out. Absolutely outstanding results. The prep work alone was better than any other painter we've used. Highly recommend.", rating: 5 },
+  ],
+}

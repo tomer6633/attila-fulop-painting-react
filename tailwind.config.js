@@ -1,0 +1,1 @@
+export default { content: ['./index.html','./src/**/*.{js,ts,jsx,tsx}'], theme: { extend: { colors: { primary:'#EA580C', secondary:'#FB923C', accent:'#C2410C', background:'#FFFBF5', foreground:'#1C1917', muted:'#FEF3E7', border:'#FED7AA' }, fontFamily: { heading:['Oswald','sans-serif'], body:['Inter','sans-serif'] } } }, plugins: [] }
